@@ -1,0 +1,21 @@
+npm init -y
+
+npm i -g typescript
+
+npm i ts-node
+
+npm i express
+
+npm i mysql2
+
+npm i dotenv
+
+npm i @types/express
+
+npm i @types/node
+
+tsc --init
+
+//////////////////////////////////
+
+npx ts-node src/app.ts
